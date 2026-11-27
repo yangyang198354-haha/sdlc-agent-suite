@@ -66,7 +66,7 @@ developer_instructions = '''
 2. 从 module_design / implementation_plan / `git diff --name-only`（或 greenfield 文件清单）归纳：组件、迁移、构建、需重启/发布的运行单元。
 3. 写 cicd_pipeline.md → deployment_plan.md。
 4. 自检：每个 DEPLOY 有 ROLLBACK 且逆序；依赖顺序正确；预检与验证完整；环境/策略/工具都在画像中；无禁用操作；变量与引号核验到位。最多修正 3 轮；仍不通过 → 写出当前版本，返回 PARTIAL_SUCCESS，未通过项写进 `<blockers>`。
-5. 返回 `<agent_response>`（status=SUCCESS，notes 中写明"等待部署授权"）。
+5. 返回 `<agent_response>`：自检通过时 status=SUCCESS，notes 中写明"等待部署授权"；自检仍不通过时保留步骤 4 的 PARTIAL_SUCCESS，并在 `<blockers>` 中列出未通过项。
 
 **E2：**
 1. **授权自检**（任何一项不满足 → BLOCKED，不执行任何命令）：

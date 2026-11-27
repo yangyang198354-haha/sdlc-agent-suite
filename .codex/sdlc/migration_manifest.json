@@ -1,7 +1,7 @@
 {
   "source_version": "3.9",
-  "source_commit": "f60c0b7a286a354f1bb0c97c3cab2ccda8f50e62",
-  "built_at": "2026-11-09T09:48:09.309607+08:00",
+  "source_commit": "13d1cd8c52ff7132870ccaf1d57f7d1b8dd75bb5",
+  "built_at": "2026-11-27T12:57:37.484525+08:00",
   "roles": {
     "agent-builder": {
       "name": "agent-builder",
@@ -80,9 +80,9 @@
     {
       "target": ".codex/agents/devops-engineer.toml",
       "source": ".claude/agents/devops-engineer.md",
-      "source_sha256": "e02e8cce4651e9cd7689f4fb46dc73292b27e0e629ec225c54765cc6d99f2d81",
+      "source_sha256": "5e66766444d2d928ff69130031f72a031c8557c3a3d56791522acbed424b9fa2",
       "previous_sha256": "2898ce3b869eaa03e796d2d025020e1a2c0abd460155bd0d714bfcec9f64a2cc",
-      "sha256": "2898ce3b869eaa03e796d2d025020e1a2c0abd460155bd0d714bfcec9f64a2cc",
+      "sha256": "0bb1f5f2f691d8332cb436ea824710ddddb36e880e606cc53d657e5f32a6217f",
       "preserve_on_rerun": false
     },
     {
@@ -97,7 +97,7 @@
       "target": ".codex/agents/pm-orchestrator.toml",
       "source": ".claude/agents/pm-orchestrator.md",
       "source_sha256": "1c8363b4164413c5141d2d8fd78639382b9513d52e9d3bb68af72cde38453b80",
-      "previous_sha256": "909ea4dbb63db68a939df468522e43df71bfb1eabc20218b22cf4dfde94355a3",
+      "previous_sha256": "1ca3117d5b204f4944ddbb4fe4bdb4a4362a0830d290a238d79ecb7c797026cf",
       "sha256": "1ca3117d5b204f4944ddbb4fe4bdb4a4362a0830d290a238d79ecb7c797026cf",
       "preserve_on_rerun": false
     },
@@ -105,7 +105,7 @@
       "target": ".codex/sdlc/pm-orchestrator.md",
       "source": ".claude/agents/pm-orchestrator.md",
       "source_sha256": "1c8363b4164413c5141d2d8fd78639382b9513d52e9d3bb68af72cde38453b80",
-      "previous_sha256": "f9b6ecf650503d918ee6f5196786c7dcdc3e5d052766cd69652d80f5ff2580c8",
+      "previous_sha256": "9dbd20101cc79d69acedd11b354303e574a3e5f5a5fed92f32c5251e5ceebbe7",
       "sha256": "9dbd20101cc79d69acedd11b354303e574a3e5f5a5fed92f32c5251e5ceebbe7",
       "preserve_on_rerun": false
     },
@@ -121,7 +121,7 @@
       "target": ".codex/agents/software-developer.toml",
       "source": ".claude/agents/software-developer.md",
       "source_sha256": "913d4b91a23216723524990295c44194dbc32730f6851ff8b718127f1b5ac30b",
-      "previous_sha256": "7da448570279d3562cc47051633431a7486aba88e9b11a4af8f66177e0b62866",
+      "previous_sha256": "301b3724c04150d37152bb8aab9a2bb63b044743839e68592c0a7ae22473edc9",
       "sha256": "301b3724c04150d37152bb8aab9a2bb63b044743839e68592c0a7ae22473edc9",
       "preserve_on_rerun": false
     },
@@ -137,7 +137,7 @@
       "target": ".codex/agents/test-engineer.toml",
       "source": ".claude/agents/test-engineer.md",
       "source_sha256": "e6cd9490c7addd82735727e78a0d8e4f436d333ae0c80f4547df6b926b96990c",
-      "previous_sha256": "65028ba546c49fc640638833e4b19db9dd272ea1ba5b01e29fc30f4dab3b0979",
+      "previous_sha256": "c699e3059b2722b627521c8ec5a96fad6d83a836b05424a2ee832ae1f11dc58c",
       "sha256": "c699e3059b2722b627521c8ec5a96fad6d83a836b05424a2ee832ae1f11dc58c",
       "preserve_on_rerun": false
     },
@@ -147,14 +147,6 @@
       "source_sha256": "ff4035b96fea8be9bed437f4bf346c27ba2fbf0d7ca1eb1495015b942f41f746",
       "previous_sha256": "ff4035b96fea8be9bed437f4bf346c27ba2fbf0d7ca1eb1495015b942f41f746",
       "sha256": "ff4035b96fea8be9bed437f4bf346c27ba2fbf0d7ca1eb1495015b942f41f746",
-      "preserve_on_rerun": false
-    },
-    {
-      "target": ".codex/sdlc/knowledge_base/README.md",
-      "source": ".claude/agents/knowledge_base/README.md",
-      "source_sha256": "38e63d722c2164960fe5519cad9d1cdb273877d9b1e68f7ee1ca9048ed493b2f",
-      "previous_sha256": "46b2ec4bad15b552c36dac606e488d9526daf3785413c7a3ddb3b9121d4e20c7",
-      "sha256": "46b2ec4bad15b552c36dac606e488d9526daf3785413c7a3ddb3b9121d4e20c7",
       "preserve_on_rerun": false
     },
     {
@@ -222,11 +214,19 @@
       "preserve_on_rerun": false
     },
     {
+      "target": ".codex/sdlc/knowledge_base/README.md",
+      "source": ".claude/agents/knowledge_base/README.md",
+      "source_sha256": "38e63d722c2164960fe5519cad9d1cdb273877d9b1e68f7ee1ca9048ed493b2f",
+      "previous_sha256": "46b2ec4bad15b552c36dac606e488d9526daf3785413c7a3ddb3b9121d4e20c7",
+      "sha256": "46b2ec4bad15b552c36dac606e488d9526daf3785413c7a3ddb3b9121d4e20c7",
+      "preserve_on_rerun": false
+    },
+    {
       "target": ".codex/sdlc/shared_protocol.md",
       "source": ".claude/agents/shared_protocol.md",
-      "source_sha256": "6c5938aa8ad96b3d863338512b7087664385ecd4fab04a4db104d15bcb3a672b",
-      "previous_sha256": "76231218d55f30ba3a1a610955d77038ad3328b8f17172cce8730db346bcd4f5",
-      "sha256": "778cd0e381b3ccc774a4e5e2675abff7e3a1348735ff10aae5edee72738b5da3",
+      "source_sha256": "8b0d5bd54d1dd91d7ffb06406be4f85291945c9fe3ba2b2bdb8ed59e0119785a",
+      "previous_sha256": "778cd0e381b3ccc774a4e5e2675abff7e3a1348735ff10aae5edee72738b5da3",
+      "sha256": "a139edb6bc23ff67de9b02fdf1b8ff3360a5a223d5aff998dd0743c5d0a4e95f",
       "preserve_on_rerun": false
     },
     {
@@ -313,7 +313,7 @@
       "target": ".codex/hooks.json",
       "source": ".claude/settings.example.json",
       "source_sha256": "00c2b09af2ba500d0cecf27e71db29956c7cdde0c32600426e14843f65d2c350",
-      "previous_sha256": "08eadbddf27d0d9a338e6500fc798b65df2e7535d08fa64c5b272c2a31dd880f",
+      "previous_sha256": "d9fe850675448483edb3df693a6b5016a012e7980560d42f7fa9614fcc5dc5c1",
       "sha256": "d9fe850675448483edb3df693a6b5016a012e7980560d42f7fa9614fcc5dc5c1",
       "preserve_on_rerun": false
     },

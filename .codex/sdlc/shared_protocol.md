@@ -37,7 +37,7 @@ nested（缺省）                                   flat（全部放在 {DOCS} 
 | pm-orchestrator | `phase_status.md`、`delivery_report.md`、`pm_escalation_*.md`、`project_workspace/_kb_inbox.jsonl`（仅 hook 未记录时补记）；子代理文档的**文件头 `<version>`/`<status>` 两行**（仅门控时）；画像初稿（仅引导时，见 PM §2） |
 | requirement-analyst | `requirements/` |
 | system-architect | `architecture/` |
-| software-developer | `development/` + 画像 P3 代码目录中的**产品代码**（含迁移）；例外：FULL_FLOW 且该组件**没有任何现有测试**时，可在画像 P3 测试位置写最小冒烟测试用于自验证（文件名含 `smoke`，在 implementation_plan 中注明，test-engineer 可接管或替换） |
+| software-developer | `development/` + 画像 P3 代码目录中的**产品代码**（含迁移）；行为变更导致现有测试必须调整时，可在画像 P3 规定的测试位置最小修改现有测试，并在 code_review_report 中逐条说明，不新建测试文件；例外：FULL_FLOW 且该组件**没有任何现有测试**时，可在画像 P3 测试位置写最小冒烟测试用于自验证（文件名含 `smoke`，在 implementation_plan 中注明，test-engineer 可接管或替换） |
 | test-engineer | `testing/` + 画像 P3 规定位置的**测试代码与测试数据**；不得改产品代码 |
 | devops-engineer | `deployment/` + 画像 P7 声明的 CI/部署配置文件（仅当 module_design 或 PM 明确要求改动它们时） |
 | kb-curator | 所有 agent 的记忆目录 `.codex/agent-memory/*/`、`project_workspace/_kb_distillation/`；`knowledge_base/generic/`（仅用户确认后） |
